@@ -7,6 +7,7 @@ describe("Тестирование модуля mathModule", function () {
       assert.strictEqual(factorial(0), 1);
       assert.strictEqual(factorial(1), 1);
       assert.strictEqual(factorial(5), 120);
+      assert.strictEqual(factorial(3), 6);
     });
 
     it("должен выбрасывать RangeError для отрицательных чисел", function () {
